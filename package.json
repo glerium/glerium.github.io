@@ -30,8 +30,16 @@
     "hexo-server": "^3.0.0",
     "hexo-symbols-count-time": "^0.7.1",
     "hexo-theme-landscape": "^1.0.0",
-    "katex": "^0.16.27",
-    "markdown-it": "^14.2.0",
+    "katex": "^0.18.4",
+    "markdown-it": "^14.4.0",
     "stylus": "^0.64.0"
+  },
+  "overrides": {
+    "domutils": "^4.1.0",
+    "glob": "^14.0.9",
+    "js-yaml": "^4.3.3",
+    "katex": "$katex",
+    "linkify-it": "^5.0.2",
+    "minimatch": "^11.0.8"
   }
 }
